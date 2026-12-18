@@ -263,8 +263,8 @@ def bygg(mapp, namn, kalla_art, kalla_skal, sprak, index):
             if b.tag == "DIVISION":
                 r = rubrik(b, Noter(), sprak)
                 if djup == 0:
-                    if not sv and hela is not None:
-                        skriv(ut / f"chapter-{kap_nr:02d}.md", "\n\n".join(hela) + "\n" + nk.md())
+                    if hela is not None:
+                        skriv(ut / kapfil(kap_nr), "\n\n".join(hela) + "\n" + nk.md())
                     kap_nr += 1
                     hela, nk = [f"# {namn} – {r}"], Noter()
                     if sv:
@@ -272,7 +272,7 @@ def bygg(mapp, namn, kalla_art, kalla_skal, sprak, index):
                 else:
                     if sv:
                         index.append(f"\n**{r}**\n")
-                    hela.append("#" * (djup + 1) + " " + r)
+                    hela.append("## " + r)
                 gang(b, djup + 1, kapitel + [r])
             elif b.tag == "ARTICLE":
                 if hela is None:  # akt utan kapitel
@@ -282,19 +282,16 @@ def bygg(mapp, namn, kalla_art, kalla_skal, sprak, index):
                 ti = ren(inl(b.find("TI.ART"), Noter(), sprak))
                 sti = b.find("STI.ART")
                 r = ti + (" – " + ren(inl(sti, Noter(), sprak)) if sti is not None else "")
+                hela += [f"### {r}", artikel(b, nk, sprak)]
                 if sv:
-                    na = Noter()
-                    kropp = artikel(b, na, sprak)
-                    fil = f"artikel-{b.get('IDENTIFIER').zfill(3)}.md"
-                    skriv(ut / "artiklar" / fil,
-                          f"# {r}\n\n*{' › '.join([namn] + kapitel)}*\n\n{kropp}\n{na.md()}")
-                    index.append(f"- [{r}]({mapp}/sv/artiklar/{fil})")
-                else:
-                    hela += [f"### {r}", artikel(b, nk, sprak)]
+                    index.append(f"- {r} → `{mapp}/sv/{kapfil(kap_nr)}`")
+
+    def kapfil(k):
+        return f"kapitel-{k:02d}.md" if sv else f"chapter-{k:02d}.md"
 
     gang(et, 0, [])
-    if not sv and hela is not None:
-        skriv(ut / f"chapter-{kap_nr:02d}.md", "\n\n".join(hela) + "\n" + nk.md())
+    if hela is not None:
+        skriv(ut / kapfil(kap_nr), "\n\n".join(hela) + "\n" + nk.md())
 
     # Bilagor
     if bilagor:

@@ -52,7 +52,7 @@ Läsaren ska alltid kunna se hur bindande ett påstående är.
 | Behov | Fil |
 |---|---|
 | Vilken artikel eller paragraf gäller frågan? | `references/innehall.md` |
-| AMLR artikel N | `references/amlr/sv/artiklar/artikel-NNN.md` (tre siffror, t.ex. `artikel-020.md`) |
+| AMLR artikel N | `innehall.md` visar kapitelfilen, t.ex. `references/amlr/sv/kapitel-03.md`. Sök på `### Artikel N –` och läs till nästa artikel |
 | AMLD6, AMLA-förordningen, TFR | Samma mönster i `amld6/`, `amlar/`, `tfr/` |
 | Skäl | `<akt>/sv/skal.md`, rubriken `## Skäl N` (stor fil: sök, läs inte hela) |
 | Bilagor | `<akt>/sv/bilagor.md` |
