@@ -1,0 +1,5 @@
+# Artikel 48 – Utbyte av information när det gäller genomförande av koncernomfattande riktlinjer i tredjeländer
+
+*AMLD6 – direktiv (EU) 2024/1640 › KAPITEL IV – TILLSYN AV FÖRHINDRANDE AV PENNINGTVÄTT › AVSNITT 1 – Allmänna bestämmelser*
+
+Tillsynsorgan, inklusive Amla, ska informera varandra om fall där ett tredjelands rätt inte tillåter genomförandet av de riktlinjer, förfaranden och kontroller som krävs enligt artikel 16 i förordning (EU) 2024/1624. I dessa fall får samordnade åtgärder vidtas av tillsynsorganen för att finna en lösning. Vid bedömningen av vilka tredjeländer som inte tillåter genomförandet av de riktlinjer, förfaranden och kontroller som krävs enligt artikel 16 i förordning (EU) 2024/1624 ska tillsynsorganen beakta eventuella rättsliga hinder som kan stå i vägen för ett korrekt genomförande av dessa riktlinjer, förfaranden och kontroller, inbegripet tystnadsplikt, en otillräcklig nivå av dataskydd och andra begränsningar för utbyte av information som kan vara relevanta för detta ändamål.

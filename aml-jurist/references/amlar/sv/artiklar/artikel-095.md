@@ -1,0 +1,11 @@
+# Artikel 95 – Samarbete med tredjeländer och internationella organisationer
+
+*AMLA-förordningen – förordning (EU) 2024/1620 › KAPITEL V – PERSONAL OCH SAMARBETE › AVSNITT 2 – Samarbete*
+
+1. För att uppfylla målen i denna förordning och utan att det påverkar medlemsstaternas och unionsinstitutionernas respektive behörigheter, kan myndigheten etablera kontakter och ingå administrativa arrangemang med myndigheter i tredjeländer som ansvarar för bekämpning av penningtvätt och finansiering av terrorism och som har befogenheter gällande reglering, tillsyn och finansunderrättelseenheter på området för bekämpning av penningtvätt och finansiering av terrorism, samt med internationella organisationer och myndigheter i tredjeländer. Dessa arrangemang får inte medföra några juridiska förpliktelser för unionen och dess medlemsstater, och de får inte heller hindra medlemsstaterna och deras behöriga myndigheter från att ingå bilaterala eller multilaterala arrangemang med dessa tredjeländer.
+
+2. Myndigheten får ta fram standardiserade administrativa arrangemang i syfte att få till stånd en konsekvent, effektiv och ändamålsenlig praxis inom unionen och för att stärka den internationella samordningen och det internationella samarbetet i kampen mot penningtvätt och finansiering av terrorism. Tillsynsmyndigheter och finansunderrättelseenheter ska göra sitt yttersta för att följa sådana standardiserade arrangemang.
+
+3. När flera av unionens tillsynsmyndigheter och finansunderrättelseenheter, å ena sidan, interagerar med myndigheter i tredjeländer, å andra sidan, i frågor som ligger inom ramarna för myndighetens uppgifter som anges i artikel 5, ska myndigheten inta en ledande roll i underlättandet av dessa interaktioner när så behövs. Denna roll ska inte påverka tillsynsmyndigheternas och finansunderrättelseenheternas normala interaktioner med myndigheter i tredjeländer.
+
+4. Myndigheten ska, inom ramen för sina befogenheter enligt denna förordning och de lagstiftningsakter som avses i artikel 1.2, bidra till att unionens intressen framställs på ett samlat, konsekvent och ändamålsenligt sätt i internationella forum, inbegripet genom att myndigheten bistår kommissionen i dess uppgifter som medlem i arbetsgruppen för finansiella åtgärder (FATF) och stöder arbetet och målen inom Egmontgruppen för finansunderrättelseenheter.

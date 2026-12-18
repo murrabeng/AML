@@ -1,0 +1,5 @@
+# Artikel 1 – Innehåll
+
+*TFR – förordning (EU) 2023/1113 › KAPITEL I – Syfte, tillämpningsområde och definitioner*
+
+I denna förordning fastställs regler om de uppgifter om betalare och betalningsmottagare som ska åtfölja överföringar av medel, i alla valutor, och de uppgifter om avsändare och mottagare som ska åtfölja överföringar av kryptotillgångar, i syfte att förebygga, upptäcka och utreda penningtvätt och finansiering av terrorism, när minst en av de betaltjänstleverantörer eller leverantörer av kryptotillgångstjänster som är involverade i överföringen av medel eller överföringen av kryptotillgångar är etablerad eller har sitt säte, beroende på vad som är tillämpligt, i unionen. I denna förordning fastställs dessutom regler om interna strategier, förfaranden och kontroller för att säkerställa att restriktiva åtgärder vidtas om minst en av de betaltjänstleverantörer eller leverantörer av kryptotillgångstjänster som medverkar i överföringen av medel eller överföringen av kryptotillgångar är etablerad eller har sitt säte, beroende på vad som är tillämpligt, i unionen.

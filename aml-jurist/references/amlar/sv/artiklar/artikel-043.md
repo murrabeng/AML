@@ -1,0 +1,9 @@
+# Artikel 43 – Översyn av metoder och förfaranden för gemensamma analyser och deras genomförande
+
+*AMLA-förordningen – förordning (EU) 2024/1620 › KAPITEL II – MYNDIGHETENS UPPGIFTER OCH BEFOGENHETER › AVSNITT 6 – Stöd- och samordningsmekanism för finansunderrättelseenheter*
+
+1. Myndigheten ska fastställa metoder och förfaranden för genomförande av gemensamma analyser, periodiskt se över dem och uppdatera dem när så krävs. Kraven på översyn och uppdatering ska också vara tillämplig för de metoder och kriterier som avses i artikel 40.1.
+
+2. De finansunderrättelseenheter som har deltagit eller på annat sätt medverkat i gemensamma analyser kan lämna synpunkter till myndigheten på hur analyserna genomförts, inbegripet synpunkter på myndighetens operativa stöd vid analysen samt synpunkter på analysresultaten, tillämpade metoder och förfaranden enligt punkt 1, de tillgängliga verktygen och samordningen mellan de deltagande finansunderrättelseenheterna. Synpunkter som betecknats som konfidentiella ska inte delas med andra finansunderrättelseenheter.
+
+3. På grundval av de synpunkter som avses i punkt 2 eller på eget initiativ kan myndigheten utfärda en uppföljningsrapport om genomförandet av den gemensamma analysen, inbegripet förslag till ändringar av metoder och förfaranden för genomförandet av den gemensamma analysen samt slutsatser om resultaten av den gemensamma analysen. Uppföljningsrapporten ska delas med alla finansunderrättelseenheter utan att konfidentiell eller skyddad information sprids. Slutsatser och rekommendationer med avseende på genomförandet av den gemensamma analysen ska delas med alla finansunderrättelseenheter som deltagit i denna gemensamma analys, och med alla andra finansunderrättelseenheter i den utsträckning dessa slutsatser och rekommendationer inte innehåller konfidentiell eller skyddad information.

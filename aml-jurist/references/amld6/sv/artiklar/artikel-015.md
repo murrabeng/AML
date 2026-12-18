@@ -1,0 +1,7 @@
+# Artikel 15 – Undantag från reglerna gällande tillgång till register över verkligt huvudmannaskap
+
+*AMLD6 – direktiv (EU) 2024/1640 › KAPITEL II – REGISTER › AVSNITT 1 – Centrala register över verkligt huvudmannaskap*
+
+I undantagsfall som ska fastställas i nationell rätt ska medlemsstaterna, om den tillgång som avses i artiklarna 11.3 och 12.1 skulle utsätta den verkliga huvudmannen för oproportionell risk för bedrägeri, kidnappning, utpressning av olika slag, trakasserier, våld eller hotelser, eller om den verkliga huvudmannen är minderårig eller på annat sätt saknar rättshandlingsförmåga, föreskriva ett undantag från sådan tillgång till alla eller vissa av personuppgifterna om den verkliga huvudmannen. Medlemsstaterna ska säkerställa att de undantagen beviljas, från fall till fall, efter en detaljerad bedömning av omständigheternas exceptionella karaktär och bekräftelse av att sådan oproportionell risk föreligger. Rätten till en administrativ omprövning av beslutet om beviljande av ett undantag och rätten till ett effektivt rättsmedel ska garanteras. En medlemsstat som har beviljat undantag ska årligen publicera statistik över antalet beviljade undantag och angivna skäl, och rapportera in uppgifterna till kommissionen.
+
+Undantag som beviljas enligt denna artikel ska inte tillämpas på de ansvariga enheter som avses i artikel 3.3 b i förordning (EU) 2024/1624 som är offentliga tjänstemän.
